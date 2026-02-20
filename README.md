@@ -1,16 +1,30 @@
-## Hi there 👋
+👋 Ben Beno
 
-<!--
-**Xelgod/Xelgod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical tools and thoughtful systems — with a strong belief that technology should be understandable, not intimidating.
 
-Here are some ideas to get you started:
+🔧 What I’m Focused On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Obsidian plugins
+
+🤖 Automation & workflow design
+
+🏗️ Clean, maintainable technical systems
+
+📚 Why I Build
+
+I’m passionate about education and making complex ideas approachable.
+The best tools don’t just work — they help people understand what’s happening under the hood.
+
+I’m especially interested in projects that:
+
+Reduce friction in thinking and organizing
+
+Turn reflection into structure
+
+Help people level up their technical confidence
+
+🚀 Current Direction
+
+Shipping small projects.
+Learning in public.
+Building consistently.
